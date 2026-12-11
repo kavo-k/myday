@@ -1,0 +1,33 @@
+{
+  "name": "myday",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,client \"npm run dev -w server\" \"npm run dev -w client\"",
+    "db:migrate": "npm run db:migrate -w server",
+    "db:generate": "npm run db:generate -w server",
+    "build": "npm run build -w server && npm run build -w client",
+    "test": "npm run test -w server",
+    "start": "npm run start -w server",
+    "test:browser": "node scripts/browser-check.mjs",
+    "format": "prettier --write client/src server/src server/test scripts",
+    "db:prepare:postgres": "npm exec -w server prisma validate",
+    "db:verify-transfer": "node scripts/transfer-sqlite.mjs verify"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "concurrently": "^9.2.1",
+    "prettier": "^3.10.2",
+    "typescript": "~5.9.3"
+  },
+  "overrides": {
+    "effect": "3.22.6"
+  }
+}

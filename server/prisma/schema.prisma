@@ -1,0 +1,65 @@
+generator client {
+ provider = "prisma-client-js"
+}
+datasource db {
+ provider = "sqlite"
+}
+model User {
+ id String @id @default(cuid())
+ name String @default("")
+ birthday String?
+ interests String @default("[]")
+ events Event[]
+ habits Habit[]
+ ratings Rating[]
+ weights Weight[]
+ ratingChanges RatingChange[]
+}
+model Event {
+ id String @id @default(cuid())
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ title String
+ date String
+ time String
+ @@index([userId,date])
+}
+model Habit {
+ id String @id @default(cuid())
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ name String
+ completions Completion[]
+}
+model Completion {
+ habitId String
+ habit Habit @relation(fields:[habitId],references:[id],onDelete:Cascade)
+ date String
+ @@id([habitId,date])
+}
+model Rating {
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ articleId String
+ category String
+ value Int
+ updatedAt DateTime @updatedAt
+ @@id([userId,articleId])
+}
+model Weight {
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ category String
+ value Int @default(0)
+ @@id([userId,category])
+}
+model RatingChange {
+ id String @id @default(cuid())
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ articleId String
+ category String
+ previous Int
+ value Int
+ createdAt DateTime @default(now())
+}

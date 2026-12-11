@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-*
+*.log
+server/src/generated/
+.playwright/
+
+server/prisma/postgresql/generated/
+
+backups/
+server/.env.*
+!server/.env.example
+!server/.env.postgresql.example
