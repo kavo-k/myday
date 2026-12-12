@@ -1,6 +1,6 @@
 /* Compact overview composition based on the supplied visual reference. */
 :root {
-  --sidebar-width: 178px;
+  --sidebar-width: 200px;
 }
 .sidebar {
   padding: 18px 10px;
@@ -8,7 +8,7 @@
 .brand {
   padding: 0 14px;
   gap: 8px;
-  font-size: 23px;
+  font-size: 1.5625rem;
   letter-spacing: -0.9px;
 }
 .brand-icon {
@@ -28,7 +28,7 @@
 nav button {
   min-height: 36px;
   padding: 9px 13px;
-  font-size: 13px;
+  font-size: 0.9375rem;
 }
 nav button.active {
   background: var(--accent-soft);
@@ -38,15 +38,12 @@ nav svg {
   width: 17px;
   height: 17px;
 }
-.local-badge {
-  font-size: 12px;
-}
 .topbar {
   height: 44px;
   margin: 0 34px;
   padding: 0;
   background: transparent;
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 .topbar > div {
   gap: 16px;
@@ -64,7 +61,7 @@ nav svg {
   padding: 22px 34px 32px;
 }
 h1 {
-  font-size: 29px;
+  font-size: 1.9375rem;
   letter-spacing: -0.8px;
 }
 .greeting {
@@ -73,7 +70,7 @@ h1 {
 }
 .greeting .muted {
   margin-top: 3px;
-  font-size: 13px;
+  font-size: 0.9375rem;
 }
 .section-overview .date-picker {
   border: 0;
@@ -82,7 +79,7 @@ h1 {
 }
 .section-overview .date-picker input {
   background: transparent;
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 .save-status {
   min-height: 0;
@@ -97,7 +94,7 @@ h1 {
   box-shadow: 0 2px 6px #1c301905;
 }
 h2 {
-  font-size: 16px;
+  font-size: 1.125rem;
 }
 .tile-head {
   margin-bottom: 14px;
@@ -137,14 +134,14 @@ h2 {
   flex-shrink: 0;
 }
 .welcome strong {
-  font-size: 14px;
+  font-size: 1rem;
 }
 .welcome p {
   margin-top: 3px;
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 .welcome .primary {
-  font-size: 12px;
+  font-size: 0.875rem;
   min-height: 34px;
   padding: 8px 14px;
 }
@@ -175,7 +172,7 @@ h2 {
   grid-column: span 6;
 }
 .month {
-  font-size: 13px;
+  font-size: 0.9375rem;
   margin-bottom: 7px;
 }
 .calendar-grid {
@@ -183,19 +180,19 @@ h2 {
 }
 .calendar-grid button {
   height: 27px;
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 .calendar-grid .weekday {
   padding: 4px 0 8px;
-  font-size: 11px;
+  font-size: 0.8125rem;
 }
 .calendar-bottom {
   margin-top: 12px;
   padding-top: 7px;
-  font-size: 11px;
+  font-size: 0.8125rem;
 }
 .calendar-bottom .text-button {
-  font-size: 11px;
+  font-size: 0.8125rem;
 }
 .month .icon {
   width: 24px;
@@ -205,7 +202,7 @@ h2 {
   margin-bottom: 12px;
 }
 .progress-label {
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 progress {
   margin: 10px 0 5px;
@@ -218,10 +215,10 @@ progress {
   gap: 8px;
 }
 .habit-main strong {
-  font-size: 13px;
+  font-size: 0.9375rem;
 }
 .habit-main small {
-  font-size: 11px;
+  font-size: 0.8125rem;
   margin-top: 2px;
 }
 .habit .icon {
@@ -238,7 +235,7 @@ progress {
 }
 .overview-habits details {
   margin-top: 5px;
-  font-size: 11px;
+  font-size: 0.8125rem;
 }
 .intention {
   position: relative;
@@ -264,7 +261,7 @@ progress {
     url("/images/misty-mountains.png") center bottom/cover no-repeat;
 }
 .intention .eyebrow {
-  font-size: 10px;
+  font-size: 0.75rem;
   letter-spacing: 1.1px;
   text-transform: uppercase;
   margin-bottom: 14px;
@@ -281,7 +278,7 @@ progress {
 }
 .intention h2 {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 22px;
+  font-size: 1.5rem;
   font-weight: 400;
   line-height: 1.3;
   letter-spacing: -0.3px;
@@ -289,7 +286,7 @@ progress {
   max-width: 370px;
 }
 .intention .disclaimer {
-  font-size: 11px;
+  font-size: 0.8125rem;
   max-width: 260px;
   margin-top: 12px;
 }
@@ -318,10 +315,10 @@ progress {
   gap: 4px;
 }
 .overview-events .empty p {
-  font-size: 13px;
+  font-size: 0.9375rem;
 }
 .overview-events .empty span {
-  font-size: 11px;
+  font-size: 0.8125rem;
 }
 .overview-events .empty svg {
   width: 20px;
@@ -331,7 +328,7 @@ progress {
   background: var(--accent-soft);
   color: var(--accent);
   border: 0;
-  font-size: 11px;
+  font-size: 0.8125rem;
   min-height: 28px;
   padding: 5px 14px;
   margin-top: 5px;
@@ -356,7 +353,7 @@ progress {
 .overview-learning .muted {
   grid-column: 1;
   grid-row: 2;
-  font-size: 12px;
+  font-size: 0.875rem;
   margin: 0;
 }
 .overview-learning .learning-weights {
@@ -365,11 +362,11 @@ progress {
 }
 .weight {
   margin: 0 0 10px;
-  font-size: 12px;
+  font-size: 0.875rem;
   gap: 10px;
 }
 .weight strong {
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 .weight span {
   width: 84px;
@@ -395,14 +392,14 @@ progress {
 }
 .overview-learning details {
   margin: 0;
-  font-size: 11px;
+  font-size: 0.8125rem;
   flex: 1;
 }
 .overview-learning details[open] {
   flex-basis: 100%;
 }
 .overview-learning .danger {
-  font-size: 11px;
+  font-size: 0.8125rem;
   margin: 0;
   padding: 3px 0;
   min-height: 0;
@@ -414,16 +411,16 @@ progress {
   margin-bottom: 12px;
 }
 .section-heading .eyebrow {
-  font-size: 9px;
+  font-size: 0.6875rem;
   letter-spacing: 1.2px;
   text-transform: uppercase;
   margin-bottom: 3px;
 }
 .section-heading h2 {
-  font-size: 21px;
+  font-size: 1.4375rem;
 }
 .section-heading .secondary {
-  font-size: 12px;
+  font-size: 0.875rem;
   min-height: 32px;
   padding: 6px 12px;
 }
@@ -432,12 +429,12 @@ progress {
   gap: 10px;
 }
 .chips button {
-  font-size: 12px;
+  font-size: 0.875rem;
   padding: 6px 10px;
   min-height: 30px;
 }
 .demo-toggle {
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 .news-grid {
   gap: 14px;
@@ -469,25 +466,25 @@ progress {
   min-width: 0;
 }
 .news-meta {
-  font-size: 11px;
+  font-size: 0.8125rem;
   gap: 5px;
 }
 .tag {
-  font-size: 10px;
+  font-size: 0.75rem;
   padding: 2px 5px;
   background: var(--accent-soft);
   color: var(--accent);
 }
 .news-card h3 {
-  font-size: 14px;
+  font-size: 1rem;
   line-height: 1.4;
   margin: 8px 0;
 }
 .news-card time {
-  font-size: 10px;
+  font-size: 0.75rem;
 }
 .news-card details {
-  font-size: 11px;
+  font-size: 0.8125rem;
   margin-top: 7px;
 }
 .ratings {
@@ -498,7 +495,7 @@ progress {
 }
 .ratings button {
   padding: 5px 6px;
-  font-size: 10px;
+  font-size: 0.75rem;
   min-height: 28px;
 }
 .widget-grid {
@@ -625,7 +622,7 @@ progress {
     gap: 2px;
   }
   nav button {
-    font-size: 10px;
+    font-size: 0.75rem;
     padding: 9px 1px;
   }
   .topbar {
@@ -636,17 +633,17 @@ progress {
     padding: 22px 16px;
   }
   h1 {
-    font-size: 27px;
+    font-size: 1.8125rem;
   }
   .greeting .muted {
-    font-size: 13px;
+    font-size: 0.9375rem;
   }
   .tile {
     padding: 18px;
   }
   .calendar-grid button {
     min-height: 38px;
-    font-size: 14px;
+    font-size: 1rem;
   }
   .welcome {
     flex-wrap: wrap;
@@ -668,11 +665,11 @@ progress {
     height: 110px;
   }
   .news-card h3 {
-    font-size: 14px;
+    font-size: 1rem;
   }
   .ratings button {
     min-height: 36px;
-    font-size: 11px;
+    font-size: 0.8125rem;
   }
   .check {
     width: 30px;
@@ -683,7 +680,7 @@ progress {
     height: 34px;
   }
   .habit-main strong {
-    font-size: 14px;
+    font-size: 1rem;
   }
   .overview-habits .history {
     display: flex;
@@ -794,5 +791,93 @@ progress {
 @media (prefers-reduced-motion: reduce) {
   .news-thumbnail img {
     transition: none;
+  }
+}
+
+/* Explicit padding prevents the browser's default button inset from shifting the check. */
+.check {
+  padding: 0;
+  width: 28px;
+  height: 28px;
+  display: inline-grid;
+  place-items: center;
+  line-height: 1;
+  vertical-align: middle;
+}
+.check svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  stroke-width: 2;
+}
+.habit-main {
+  align-items: center;
+  column-gap: 10px;
+}
+.habit-main .grow {
+  min-width: 0;
+}
+.theme-toggle {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
+}
+@media (min-width: 1051px) {
+  .overview-calendar .calendar-grid button {
+    height: 28px;
+  }
+  .overview-calendar .calendar-grid .weekday {
+    line-height: 18px;
+  }
+  .overview-calendar .month {
+    margin-bottom: 8px;
+  }
+  .overview-calendar .calendar-bottom {
+    padding-top: 8px;
+  }
+  .overview-intention .intention {
+    min-height: 280px;
+  }
+  .overview-calendar > .tile,
+  .overview-habits > .tile {
+    padding: 18px;
+  }
+  .overview-learning .weight {
+    margin-bottom: 10px;
+  }
+}
+@media (max-width: 1250px) {
+  .habit-main .grow {
+    flex-basis: calc(100% - 40px);
+  }
+}
+@media (max-width: 580px) {
+  .check {
+    width: 32px;
+    height: 32px;
+  }
+  .habit-main .grow {
+    flex-basis: calc(100% - 44px);
+  }
+  .news-card {
+    grid-template-columns: 64px minmax(0, 1fr);
+  }
+  .news-meta {
+    gap: 6px;
+  }
+  .today-label {
+    font-size: 0.75rem;
+  }
+  nav button {
+    font-size: 0.6875rem;
+  }
+  .section-heading {
+    align-items: flex-start;
+  }
+  .section-heading h2 {
+    font-size: 1.25rem;
+  }
+  .section-heading .secondary {
+    flex-shrink: 0;
   }
 }

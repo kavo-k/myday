@@ -54,13 +54,13 @@ h1 {
   line-height: 1.25;
 }
 h2 {
-  font-size: 17px;
+  font-size: 1.1875rem;
   font-weight: 600;
   letter-spacing: -0.25px;
   line-height: 1.4;
 }
 h3 {
-  font-size: 18px;
+  font-size: 1.25rem;
   font-weight: 600;
   line-height: 1.5;
 }
@@ -68,7 +68,7 @@ p {
   line-height: 1.65;
 }
 small {
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 svg {
   flex-shrink: 0;
@@ -115,7 +115,7 @@ input[type="checkbox"] {
   align-items: center;
   gap: 10px;
   padding: 0 12px;
-  font-size: 21px;
+  font-size: 1.4375rem;
   font-weight: 650;
   letter-spacing: -0.7px;
 }
@@ -133,7 +133,7 @@ input[type="checkbox"] {
   height: 19px;
 }
 .sidebar-caption {
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
   margin: 12px 12px 36px;
 }
@@ -149,7 +149,7 @@ nav button {
   padding: 11px 12px;
   min-height: 42px;
   border-radius: var(--control-radius);
-  font-size: 14px;
+  font-size: 1rem;
   color: var(--text-secondary);
   text-align: left;
 }
@@ -168,26 +168,13 @@ nav button.active svg {
 .sidebar-bottom {
   margin-top: auto;
 }
-.local-badge {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  font-size: 13px;
-  line-height: 1.6;
-  border-top: 1px solid var(--border);
-  padding: 20px 10px 10px;
-  color: var(--text-secondary);
-}
-.local-badge small {
-  font-size: 11px;
-}
 .theme-toggle {
   display: flex;
   gap: 10px;
   align-items: center;
   width: 100%;
   padding: 12px 10px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   border-radius: var(--control-radius);
 }
 .theme-toggle:hover {
@@ -206,7 +193,7 @@ main {
   justify-content: space-between;
   align-items: center;
   gap: 12px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   background: var(--surface);
 }
 .topbar > div {
@@ -223,7 +210,7 @@ main {
   border: 1px solid var(--border);
   border-radius: 50%;
   background: var(--surface-subtle);
-  font-size: 13px;
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 .page {
@@ -242,13 +229,13 @@ main {
   margin-top: 10px;
 }
 .eyebrow {
-  font-size: 12px;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--text-secondary);
   margin-bottom: 8px;
 }
 .muted {
-  font-size: 14px;
+  font-size: 1rem;
   color: var(--text-secondary);
 }
 .date-picker {
@@ -266,13 +253,13 @@ main {
   border: 0;
   padding: 9px 0;
   min-height: 40px;
-  font-size: 14px;
+  font-size: 1rem;
 }
 .save-status {
   display: block;
   min-height: 24px;
   margin-bottom: 12px;
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
 }
 .dashboard-grid {
@@ -330,7 +317,7 @@ main {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 14px;
+  font-size: 1rem;
   margin: 0 -7px 16px;
 }
 .month strong {
@@ -346,12 +333,12 @@ main {
 .calendar-grid button {
   height: 36px;
   border-radius: 6px;
-  font-size: 14px;
+  font-size: 1rem;
   position: relative;
   font-variant-numeric: tabular-nums;
 }
 .calendar-grid .weekday {
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
   padding: 4px 0 12px;
 }
@@ -387,12 +374,12 @@ main {
   border-top: 1px solid var(--border);
   margin-top: 20px;
   padding-top: 12px;
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
 }
 .text-button {
   min-height: 32px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--accent);
   padding: 6px 0;
   text-align: left;
@@ -417,11 +404,11 @@ main {
 }
 .empty p {
   color: var(--text-primary);
-  font-size: 14px;
+  font-size: 1rem;
 }
 .empty span {
   max-width: 260px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   line-height: 1.6;
 }
 .event-list {
@@ -433,7 +420,7 @@ main {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-size: 14px;
+  font-size: 1rem;
 }
 .event strong {
   flex: 1;
@@ -443,7 +430,7 @@ main {
 }
 .event time {
   padding-right: 6px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-secondary);
   font-variant-numeric: tabular-nums;
 }
@@ -454,7 +441,7 @@ main {
   display: flex;
   justify-content: space-between;
   gap: 8px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-secondary);
 }
 .progress-label strong {
@@ -495,14 +482,14 @@ progress::-moz-progress-bar {
   align-items: center;
 }
 .habit-main strong {
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
   overflow-wrap: anywhere;
 }
 .habit-main small {
   display: block;
   margin-top: 5px;
-  font-size: 12px;
+  font-size: 0.875rem;
   line-height: 1.6;
   color: var(--text-secondary);
 }
@@ -541,7 +528,7 @@ progress::-moz-progress-bar {
   border-radius: 5px;
   background: var(--surface-subtle);
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
 }
 .history button:hover {
@@ -558,28 +545,28 @@ progress::-moz-progress-bar {
   align-items: center;
 }
 .big-number {
-  font-size: 28px;
+  font-size: 1.875rem;
   font-weight: 500;
   letter-spacing: -1px;
   font-variant-numeric: tabular-nums;
 }
 .mini-summary h2 {
-  font-size: 14px;
+  font-size: 1rem;
 }
 .mini-summary p {
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
   margin-top: 5px;
 }
 .intention h2 {
-  font-size: 19px;
+  font-size: 1.3125rem;
   font-weight: 500;
   line-height: 1.6;
   letter-spacing: -0.3px;
   margin: 20px 0;
 }
 .disclaimer {
-  font-size: 12px;
+  font-size: 0.875rem;
   line-height: 1.6;
   color: var(--text-secondary);
   margin-top: 16px;
@@ -588,14 +575,14 @@ progress::-moz-progress-bar {
   margin-bottom: 10px;
 }
 .learning > .muted {
-  font-size: 13px;
+  font-size: 0.9375rem;
   margin-bottom: 22px;
 }
 .weight {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   margin: 18px 0;
 }
 .weight span {
@@ -611,7 +598,7 @@ progress::-moz-progress-bar {
 .weight strong {
   width: 20px;
   text-align: right;
-  font-size: 13px;
+  font-size: 0.9375rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
@@ -626,7 +613,7 @@ progress::-moz-progress-bar {
   background: var(--text-secondary);
 }
 details {
-  font-size: 12px;
+  font-size: 0.875rem;
   line-height: 1.7;
   color: var(--text-secondary);
   margin-top: 14px;
@@ -657,7 +644,7 @@ details p {
   margin-bottom: 24px;
 }
 .section-heading h2 {
-  font-size: 22px;
+  font-size: 1.5rem;
   font-weight: 600;
 }
 .primary,
@@ -669,7 +656,7 @@ details p {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
 }
 .primary {
@@ -706,7 +693,7 @@ details p {
   min-height: 36px;
   border: 1px solid transparent;
   border-radius: var(--control-radius);
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-secondary);
 }
 .chips button:hover {
@@ -723,7 +710,7 @@ details p {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-secondary);
 }
 .news-grid {
@@ -741,12 +728,12 @@ details p {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px;
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
 }
 .tag {
   display: inline-flex;
-  font-size: 12px;
+  font-size: 0.875rem;
   background: var(--surface-subtle);
   color: var(--text-secondary);
   padding: 4px 8px;
@@ -754,7 +741,7 @@ details p {
 }
 .news-card h3 {
   margin: 20px 0;
-  font-size: 18px;
+  font-size: 1.25rem;
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
@@ -766,7 +753,7 @@ details p {
   color: var(--text-secondary);
 }
 .news-card time {
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
   margin-top: auto;
 }
@@ -783,7 +770,7 @@ details p {
   min-height: 32px;
   border: 1px solid var(--border);
   border-radius: var(--control-radius);
-  font-size: 12px;
+  font-size: 0.875rem;
   color: var(--text-secondary);
 }
 .ratings button:hover {
@@ -795,7 +782,7 @@ details p {
   border-color: var(--accent);
 }
 .source-status {
-  font-size: 12px;
+  font-size: 0.875rem;
 }
 .widget-grid {
   display: grid;
@@ -804,7 +791,7 @@ details p {
   margin-top: 40px;
 }
 .zodiac-name {
-  font-size: 22px;
+  font-size: 1.5rem;
   font-weight: 500;
   margin: 22px 0 16px;
 }
@@ -828,12 +815,12 @@ details p {
   color: var(--text-secondary);
 }
 .card-art strong {
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
 }
 .tarot > p:not(.disclaimer),
 .dice > p:not(.disclaimer) {
-  font-size: 14px;
+  font-size: 1rem;
   margin: 16px 0;
 }
 .tarot > .secondary,
@@ -869,7 +856,7 @@ form label {
   display: flex;
   flex-direction: column;
   gap: 9px;
-  font-size: 14px;
+  font-size: 1rem;
 }
 fieldset {
   border: 0;
@@ -877,7 +864,7 @@ fieldset {
   margin: 0;
 }
 legend {
-  font-size: 14px;
+  font-size: 1rem;
   font-weight: 500;
   margin-bottom: 8px;
 }
@@ -902,7 +889,7 @@ legend {
   background: var(--accent-soft);
 }
 .profile-info {
-  font-size: 14px;
+  font-size: 1rem;
   color: var(--text-secondary);
 }
 .tile > p + p {
@@ -923,11 +910,11 @@ legend {
   margin-bottom: 24px;
 }
 .welcome strong {
-  font-size: 15px;
+  font-size: 1.0625rem;
   font-weight: 600;
 }
 .welcome p {
-  font-size: 13px;
+  font-size: 0.9375rem;
   color: var(--text-secondary);
   margin-top: 5px;
 }
@@ -942,7 +929,7 @@ legend {
   border-radius: var(--control-radius);
   color: var(--danger);
   background: var(--danger-surface);
-  font-size: 14px;
+  font-size: 1rem;
 }
 .error button {
   text-decoration: underline;
@@ -954,7 +941,7 @@ legend {
   padding: 24px;
 }
 .demo-panel > p {
-  font-size: 14px;
+  font-size: 1rem;
   color: var(--text-secondary);
   margin: 10px 0 24px;
 }
@@ -989,7 +976,7 @@ footer {
   border-top: 1px solid var(--border);
   margin-top: 48px;
   padding-top: 24px;
-  font-size: 13px;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--text-secondary);
 }
@@ -1066,7 +1053,6 @@ footer span:last-child {
     justify-content: center;
     padding: 12px;
   }
-  .local-badge,
   .theme-toggle {
     justify-content: center;
     padding-inline: 0;
@@ -1130,7 +1116,7 @@ footer span:last-child {
     flex-direction: column;
     gap: 5px;
     padding: 9px 1px;
-    font-size: 10px;
+    font-size: 0.75rem;
     min-width: 0;
   }
   nav span {
@@ -1150,13 +1136,13 @@ footer span:last-child {
     gap: 10px;
   }
   .today-label {
-    font-size: 12px;
+    font-size: 0.875rem;
   }
   .greeting {
     gap: 20px;
   }
   .greeting .muted {
-    font-size: 14px;
+    font-size: 1rem;
   }
   .tile {
     padding: 20px;
@@ -1202,11 +1188,11 @@ footer span:last-child {
     min-height: 40px;
   }
   .section-heading h2 {
-    font-size: 20px;
+    font-size: 1.375rem;
   }
   .section-heading .secondary {
     padding-inline: 10px;
-    font-size: 13px;
+    font-size: 0.9375rem;
   }
   .welcome {
     padding: 20px;

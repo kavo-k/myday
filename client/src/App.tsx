@@ -792,14 +792,6 @@ export default function App() {
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <div className="local-badge">
-            <Leaf size={18} />
-            <span>
-              Локальный профиль
-              <br />
-              <small>Без облачной синхронизации</small>
-            </span>
-          </div>
           <button
             className="theme-toggle"
             onClick={() => setTheme(theme === "light" ? "dark" : "light")}

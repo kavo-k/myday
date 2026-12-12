@@ -80,6 +80,24 @@ try {
         .querySelector('[aria-label="Выполнение: Читать 20 минут"]')
         ?.getAttribute("aria-pressed") === "true",
   );
+  const checkCenter = await page
+    .getByRole("button", { name: "Выполнение: Читать 20 минут" })
+    .evaluate((button) => {
+      const b = button.getBoundingClientRect(),
+        s = button.querySelector("svg").getBoundingClientRect();
+      return {
+        x: Math.abs(b.x + b.width / 2 - s.x - s.width / 2),
+        y: Math.abs(b.y + b.height / 2 - s.y - s.height / 2),
+      };
+    });
+  assert.ok(
+    checkCenter.x < 1 && checkCenter.y < 1,
+    "Check icon is centered in its button",
+  );
+  assert.equal(
+    await page.getByText("Локальный профиль", { exact: true }).count(),
+    0,
+  );
   await page.reload();
   await page.getByRole("button", { name: "Привычки", exact: true }).click();
   await page.getByLabel("Выбранная дата").fill("2026-12-11");
