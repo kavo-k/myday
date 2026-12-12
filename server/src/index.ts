@@ -3,8 +3,10 @@ import { db, initialize } from "./db.js";
 import { safeError } from "./config.js";
 try {
   await initialize();
-  const server = app.listen(Number(process.env.PORT ?? 3001), "127.0.0.1", () =>
-    console.log(`MyDay: http://127.0.0.1:${process.env.PORT ?? 3001}`),
+  const server = app.listen(
+    Number(process.env.PORT ?? 3001),
+    process.env.HOST ?? "127.0.0.1",
+    () => console.log(`MyDay: http://127.0.0.1:${process.env.PORT ?? 3001}`),
   );
   server.on("error", (error) => {
     console.error(safeError(error));
